@@ -1,4 +1,4 @@
-const CACHE = 'form-v4';
+const CACHE = 'form-v5';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png',
   "./exercise-floor-press-0.jpg",
   "./exercise-floor-press-1.jpg",
