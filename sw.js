@@ -1,5 +1,22 @@
-const CACHE = 'form-v3';
-const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
+const CACHE = 'form-v4';
+const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png',
+  "./exercise-floor-press-0.jpg",
+  "./exercise-floor-press-1.jpg",
+  "./exercise-triceps-extension-0.jpg",
+  "./exercise-triceps-extension-1.jpg",
+  "./exercise-dead-bug-0.jpg",
+  "./exercise-dead-bug-1.jpg",
+  "./exercise-dumbbell-row-0.jpg",
+  "./exercise-dumbbell-row-1.jpg",
+  "./exercise-biceps-curl-0.jpg",
+  "./exercise-biceps-curl-1.jpg",
+  "./exercise-reverse-fly-0.jpg",
+  "./exercise-reverse-fly-1.jpg",
+  "./exercise-shoulder-press-0.jpg",
+  "./exercise-shoulder-press-1.jpg",
+  "./exercise-lateral-raise-0.jpg",
+  "./exercise-lateral-raise-1.jpg"
+];
 const scope = new URL(self.registration.scope);
 
 self.addEventListener('install', event => {
